@@ -1,3 +1,4 @@
 source "https://rubygems.org"
 
-gem "jekyll"
+# Matches the Jekyll environment GitHub Pages uses to build the site
+gem "github-pages", group: :jekyll_plugins
