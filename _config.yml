@@ -1,7 +1,7 @@
 # Site settings
 name: Andrew L. Hodges
 email: andrew@ahodg.es
-#canonical_url: https://edwinexemplar.com
+canonical_url: https://ahodg.es
 keywords: "Software Engineer, Python, Ruby, Machine Learning, Deep Learning, Startups, Agile, Pair Programming"
 skills: "Software Engineering Leadership in Austin, TX"
 baseurl:
@@ -35,3 +35,9 @@ color:
 # Build settings
 markdown: kramdown
 permalink: pretty
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - LICENCE
+  - screenshot.png

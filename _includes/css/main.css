@@ -150,6 +150,12 @@ header .intro-text .skills {
     }
 }
 
+html {
+    scroll-behavior: smooth;
+    /* keep anchor targets clear of the fixed navbar */
+    scroll-padding-top: 70px;
+}
+
 .navbar {
     text-transform: uppercase;
     font-family: Montserrat,"Helvetica Neue",Helvetica,Arial,sans-serif;
